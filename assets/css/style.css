@@ -52,35 +52,41 @@
 
 .parent {
     width: 100%;
+    padding: 0px 16px;
     background-color: rgba(0, 25, 86, 1);
 }
 
 .container-2 {
     color: white;
-    gap: 40px;
+    gap: 69px;
     align-items: center;
+    max-width: 1675px;
 }
 
 .child {
     max-width: 737px !important;
     padding-bottom: 98px;
     padding-top: 98px;
-    padding-left: 40px;
+    /* padding-left: 40px; */
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .hero {
     font-weight: 800;
     font-size: clamp(32px, 6vw, 78px);
-    line-height: 1.2;
+    line-height: 104px;
     text-transform: uppercase;
-    margin-bottom: 20px;
+    margin-bottom: 26px;
+    color: white;
 }
 
 .para {
     font-weight: 500;
     font-size: clamp(16px, 2.5vw, 26px);
     line-height: 1.6;
-    margin-bottom: 40px;
+    margin-bottom: 60px;
+    color: white;
 }
 
 .hero-btn {
@@ -118,6 +124,8 @@
 .hero-slider-wrap {
     max-width: 869px;
     width: 100%;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .hero-slide {
@@ -166,7 +174,7 @@
 }
 
 .hero-slider-wrap {
-    padding: 20px;
+    padding: 20px 0px;
 }
 
 
@@ -177,7 +185,8 @@
     }
 
     .child {
-        padding: 60px 20px;
+        padding-top: 60px;
+        padding-bottom: 0;
     }
 }
 
@@ -192,7 +201,7 @@
 
     .menu {
         position: fixed;
-        background-color:black;
+        background-color: white;
         color: aliceblue;
         width: 100%;
         height: 100%;
@@ -202,17 +211,13 @@
         align-items: center;
         display: flex;
         transition: all 0.3s;
+        z-index: 1;
     }
 
     .menu a {
-        color: white;
+        color: black;
         font-size: 24px;
         gap: 10px;
-    }
-
-    .position-absolute {
-        width: 254px;
-        height: 156px;
     }
 
     #menu-button:checked~.menu {
@@ -222,9 +227,17 @@
     .menu-line {
         cursor: pointer;
     }
+
+    .hero {
+        line-height: normal;
+    }
 }
 
 @media (max-width: 768px) {
+    .hero {
+        line-height: normal;
+    }
+
     .logo {
         width: 160px !important;
     }
@@ -238,7 +251,7 @@
 
 @media (max-width: 576px) {
     .hero {
-        line-height: 1.3;
+        line-height: normal;
     }
 
     .para {
@@ -264,6 +277,6 @@
     }
 
     .child {
-        padding: 40px 15px;
+        padding: 15px 15px;
     }
 }
